@@ -74,7 +74,7 @@ No Visual Studio needed: Windows already ships the C# compiler of .NET Framework
 build.bat
 ```
 
-You get `Sentinel.exe` and `Sentinel-portable.zip` next to the sources. The settings window in `ui\` (plain HTML, CSS and JavaScript, no build step) and WebView2 in `lib\` are packed inside the exe: what's in there, and its licenses, is in [lib/README.md](lib/README.md). The icons come from `icon/make-icons.py` (Python, Pillow and Chrome), drawn with [Lucide](https://lucide.dev) glyphs, the same ones the window uses.
+You get `Sentinel.exe` and `Sentinel-portable.zip` next to the sources. The settings window in `ui\` (plain HTML, CSS and JavaScript, no build step) and WebView2 in `lib\` are packed inside the exe: WebView2 is BSD, license in [lib/WebView2-LICENSE.txt](lib/WebView2-LICENSE.txt). The icons come from `icon/make-icons.py` (Python, Pillow and Chrome), drawn with [Lucide](https://lucide.dev) glyphs, the same ones the window uses.
 
 ### Support
 
@@ -141,7 +141,7 @@ Non serve Visual Studio: Windows ha già il compilatore C# di .NET Framework 4.
 build.bat
 ```
 
-Ottieni `Sentinel.exe` e `Sentinel-portable.zip` accanto ai sorgenti. La finestra delle impostazioni in `ui\` (HTML, CSS e JavaScript semplici, niente build) e WebView2 in `lib\` finiscono dentro l'exe: cosa c'è e con quali licenze è in [lib/README.md](lib/README.md). Le icone le genera `icon/make-icons.py` (Python, Pillow e Chrome), con i glifi di [Lucide](https://lucide.dev), gli stessi della finestra.
+Ottieni `Sentinel.exe` e `Sentinel-portable.zip` accanto ai sorgenti. La finestra delle impostazioni in `ui\` (HTML, CSS e JavaScript semplici, niente build) e WebView2 in `lib\` finiscono dentro l'exe: WebView2 è BSD, licenza in [lib/WebView2-LICENSE.txt](lib/WebView2-LICENSE.txt). Le icone le genera `icon/make-icons.py` (Python, Pillow e Chrome), con i glifi di [Lucide](https://lucide.dev), gli stessi della finestra.
 
 ### Supporto
 
